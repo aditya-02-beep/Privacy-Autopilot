@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {verifyUser} from "@/lib/auth";
+export async function POST(r:Request){try{const {email,password}=await r.json();const id=verifyUser(email||"",password||"");if(!id)return NextResponse.json({error:"Invalid email or password."},{status:401});const res=NextResponse.json({ok:true});res.cookies.set("pa_user",String(id),{httpOnly:true,sameSite:"lax",secure:process.env.NODE_ENV==="production",path:"/"});return res}catch{return NextResponse.json({error:"Unable to sign in."},{status:400})}}

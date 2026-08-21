@@ -1,0 +1,25 @@
+student_id,name,age,city,school,income,attendance,study_hours,exam_score,assignment_score,final_score
+STU-1001,Ava Brooks,17,Aurora,Northfield Academy,58000,96,14,88,91,90
+STU-1002,Liam Chen,18,Riverton,Northfield Academy,72000,92,11,82,85,84
+STU-1003,Maya Patel,17,Aurora,Eastbridge School,51000,98,16,94,92,94
+STU-1004,Noah Williams,18,Lakeside,Eastbridge School,68000,89,9,76,81,79
+STU-1005,Emma Garcia,17,Riverton,Westvale College,63000,95,13,87,89,88
+STU-1006,Oliver Kim,18,Aurora,Westvale College,75000,91,10,80,83,82
+STU-1007,Sophia Nguyen,17,Lakeside,Northfield Academy,54000,97,15,91,93,92
+STU-1008,Elijah Davis,18,Riverton,Eastbridge School,61000,90,8,74,78,76
+STU-1009,Isabella Moore,17,Aurora,Westvale College,70000,94,12,85,88,87
+STU-1010,James Wilson,18,Lakeside,Northfield Academy,56000,88,7,71,75,73
+STU-1011,Amelia Rivera,17,Riverton,Eastbridge School,66000,96,14,90,90,91
+STU-1012,Benjamin Hall,18,Aurora,Westvale College,73000,93,11,83,86,85
+STU-1013,Charlotte Young,17,Lakeside,Northfield Academy,59000,99,17,95,94,96
+STU-1014,Lucas Allen,18,Riverton,Eastbridge School,64000,87,8,70,77,74
+STU-1015,Harper King,17,Aurora,Westvale College,69000,95,13,88,90,89
+STU-1016,Henry Scott,18,Lakeside,Northfield Academy,55000,90,9,77,80,78
+STU-1017,Evelyn Adams,17,Riverton,Eastbridge School,62000,97,15,92,91,93
+STU-1018,Alexander Baker,18,Aurora,Westvale College,76000,92,10,81,84,83
+STU-1019,Abigail Carter,17,Lakeside,Northfield Academy,57000,98,16,93,95,94
+STU-1020,Daniel Evans,18,Riverton,Eastbridge School,65000,89,8,73,79,76
+STU-1021,Emily Flores,17,Aurora,Westvale College,71000,96,14,89,92,91
+STU-1022,Matthew Green,18,Lakeside,Northfield Academy,53000,91,10,79,82,81
+STU-1023,Grace Hill,17,Riverton,Eastbridge School,67000,97,15,91,94,93
+STU-1024,Jackson Reed,18,Aurora,Westvale College,74000,88,7,72,76,75
