@@ -1,6 +1,8 @@
 import Database from "better-sqlite3";
 import path from "path";
 import fs from "fs";
+
+
 const dir=path.join(process.cwd(),"data"); if(!fs.existsSync(dir))fs.mkdirSync(dir,{recursive:true});
 const db=new Database(path.join(dir,"privacy-autopilot.db"));
 db.pragma("journal_mode = WAL");
