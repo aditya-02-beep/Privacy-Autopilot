@@ -8,6 +8,11 @@
     "start": "next start",
     "lint": "eslint"
   },
+
+
+
+
+  
   "dependencies": {
     "better-sqlite3": "12.6.2",
     "next": "16.1.6",
