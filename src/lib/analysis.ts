@@ -4,7 +4,6 @@ type ColumnProfile = {
   privacyRisk: number;
   utilityContribution: number;
 };
-
 export type ProtectionResult = {
   privacyBefore: number;
   privacyAfter: number;
@@ -16,7 +15,6 @@ export type ProtectionResult = {
   protectedCsv: string;
   protectionNote: string;
 };
-
 const directIdentifierPattern =
   /(^|[_\s-])(student[_\s-]?id|id|identifier|name|full[_\s-]?name|email|e[_\s-]?mail|phone|mobile|address|street|passport|ssn|aadhaar|account|ip)([_\s-]|$)/i;
 
