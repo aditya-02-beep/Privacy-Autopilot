@@ -4,6 +4,9 @@ type ColumnProfile = {
   privacyRisk: number;
   utilityContribution: number;
 };
+
+
+
 export type ProtectionResult = {
   privacyBefore: number;
   privacyAfter: number;
